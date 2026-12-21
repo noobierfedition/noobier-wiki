@@ -66,7 +66,7 @@ export default (() => {
       <head>
         <title>{title}</title>
         <meta charSet="utf-8" />
-        <meta name="google-site-verification" content="gcNVQXY_QWU_ta8uhGCA98r_gSXLmYOjNijSYbrUS" />
+        <meta name="google-site-verification" content="gzNVQXY-QVU_zTz6UmqCAU6w-g3XtmYROjNljsYbFU8" />
         {coreStylesheet && <link rel="preload" href={coreStylesheet} as="style" />}
         {coreScript && coreScript.contentType === "external" && (
           <link rel="preload" href={coreScript.src} as="script" />
