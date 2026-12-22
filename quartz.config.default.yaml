@@ -2,7 +2,7 @@
 configuration:
   pageTitle: Архив Noobier Fedition
   pageTitleSuffix: ""
-  enableSPA: true
+  enableSPA: false
   enablePopovers: true
   prefetch: viewport
   analytics:
